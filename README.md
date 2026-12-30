@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec7,50:a855f7,100:22d3ee&height=220&section=header&text=OmniDev&fontSize=72&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=~%20nyaa%2C%20welcome%20to%20my%20lair%20~&descSize=20&descAlignY=58" width="100%" alt="OmniDev header" />
+<img src="assets/banner.svg" width="100%" alt="OmniDev banner: player connected, neko on the moon" />
 
 <a href="https://github.com/OmmniDevv">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF6EC7&center=true&vCenter=true&width=620&lines=Konnichiwa%2C+minna-san!+(%3D%5E%EF%BD%A5%CF%89%EF%BD%A5%5E%3D);Fullstack+dev+powered+by+anime+%26+kopi;I+use+NyArch+Linux%2C+btw+%3E_%3C;Creator+of+KANA+-+WhatsApp+bot+moe;Elaina-chan+is+best+girl+%E2%9C%A8" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF6EC7&center=true&vCenter=true&width=620&lines=Konnichiwa%2C+minna-san!+(%3D%5E%EF%BD%A5%CF%89%EF%BD%A5%5E%3D);Fullstack+dev+powered+by+anime+%26+kopi;I+use+Arch+Linux%2C+btw+%3E_%3C;Creator+of+KANA+-+WhatsApp+bot+moe;Elaina-chan+is+best+girl+%E2%9C%A8" alt="typing intro" />
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/NyArch_Linux-btw-ff6ec7?style=for-the-badge&logo=archlinux&logoColor=white" alt="NyArch Linux" />
+  <img src="https://img.shields.io/badge/I_use_Arch-btw-ff6ec7?style=for-the-badge&logo=archlinux&logoColor=white" alt="I use Arch btw" />
   <img src="https://img.shields.io/badge/Fullstack-Dev-a855f7?style=for-the-badge&logo=javascript&logoColor=white" alt="Fullstack Dev" />
   <img src="https://img.shields.io/badge/Weeb-Certified-22d3ee?style=for-the-badge&logo=crunchyroll&logoColor=white" alt="Weeb Certified" />
   <img src="https://komarev.com/ghpvc/?username=OmmniDevv&label=Visitors&color=ff6ec7&style=for-the-badge" alt="profile views" />
@@ -17,31 +17,14 @@
 
 ## 🌸 Status Window
 
-<table>
-<tr>
-<td width="55%" valign="top">
+<p align="center">
+  <img src="assets/status.svg" width="100%" alt="Status window: OmniDev, Fullstack Engineer, Bot Summoner, stats, skills and buffs" />
+</p>
 
-```yaml
-╔══════════ STATUS WINDOW ══════════╗
-  name   : Abdul Malik Rizky Nur Rahmat
-  alias  : OmniDev
-  class  : Fullstack Engineer (Lv. ??)
-  os     : NyArch Linux  ฅ^•ﻌ•^ฅ
-  skills :
-    - JavaScript / TypeScript
-    - Laravel · Node.js · Web UI
-    - WhatsApp bot summoning
-  buffs  : [kopi +50 INT] [lofi +20 FOCUS]
-  quest  : building stuff in public ✨
-╚═══════════════════════════════════╝
-```
-
-</td>
-<td width="45%" align="center" valign="middle">
-  <img src="assets/hero.gif" width="100%" alt="anime girl dancing" />
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/hero.gif" width="360" alt="anime girl dancing" /><br />
+  <sub><i>current mood: vibing while the build runs (=^･ω･^=)</i></sub>
+</p>
 
 ## 🔮 Equipped Skills
 
@@ -118,6 +101,5 @@ ReSuSFS dengan patch deteksi KMI untuk custom kernel (original by ahmed-alnassif
 
 <p><i>"Arigatou for visiting~ jangan lupa kasih ⭐ ya!" (｡•̀ᴗ-)✧</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a855f7,100:ff6ec7&height=120&section=footer" width="100%" alt="footer" />
 
 </div>

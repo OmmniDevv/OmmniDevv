@@ -19,7 +19,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ff9f1c&color_dots=#101c30,#0d3a66,#14609f,#2b8de0,#8fd0ff
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Publikasikan ke branch output
         uses: crazy-max/ghaction-github-pages@v4

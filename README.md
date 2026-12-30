@@ -1,33 +1,105 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/banner.svg" width="100%" alt="Notification: OmniDev, Abdul Malik Rizky Nur Rahmat, Fullstack Engineer. I use Arch, btw >_<" />
+<img src="assets/banner.svg" width="100%" alt="OmniDev banner: player connected, neko on the moon" />
 
-<img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/status.svg" width="100%" alt="Status window with live GitHub stats: level, rank, EXP, streak" />
+<a href="https://github.com/OmmniDevv">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF6EC7&center=true&vCenter=true&width=620&lines=Konnichiwa%2C+minna-san!+(%3D%5E%EF%BD%A5%CF%89%EF%BD%A5%5E%3D);Fullstack+dev+powered+by+anime+%26+kopi;I+use+Arch+Linux%2C+btw+%3E_%3C;Creator+of+KANA+-+WhatsApp+bot+moe;Elaina-chan+is+best+girl+%E2%9C%A8" alt="typing intro" />
+</a>
 
-<img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/skills.svg" width="100%" alt="Skills: top languages by share of code in public repos" />
+<p>
+  <img src="https://img.shields.io/badge/I_use_Arch-btw-ff6ec7?style=for-the-badge&logo=archlinux&logoColor=white" alt="I use Arch btw" />
+  <img src="https://img.shields.io/badge/Fullstack-Dev-a855f7?style=for-the-badge&logo=javascript&logoColor=white" alt="Fullstack Dev" />
+  <img src="https://img.shields.io/badge/Weeb-Certified-22d3ee?style=for-the-badge&logo=crunchyroll&logoColor=white" alt="Weeb Certified" />
+  <img src="https://komarev.com/ghpvc/?username=OmmniDevv&label=Visitors&color=ff6ec7&style=for-the-badge" alt="profile views" />
+</p>
 
-<img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/header-quests.svg" width="100%" alt="Quest log" />
+</div>
 
-<a href="https://github.com/OmmniDevv/kana-md"><img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/quest-kana-md.svg" width="49%" alt="Main quest: kana-md, WhatsApp bot KANA" /></a>
-<a href="https://github.com/OmmniDevv/kana-web"><img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/quest-kana-web.svg" width="49%" alt="Side quest: kana-web, dashboard for KANA" /></a>
-<br />
-<a href="https://github.com/OmmniDevv/Elaina-MD"><img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/quest-elaina-md.svg" width="49%" alt="Cleared quest: Elaina-MD, archived WhatsApp bot" /></a>
-<a href="https://github.com/OmmniDevv/ReSuSFS"><img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/quest-resusfs.svg" width="49%" alt="Side quest: ReSuSFS, KMI detection patch" /></a>
+## 🌸 Status Window
 
-<img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/header-map.svg" width="100%" alt="Dungeon map" />
+<p align="center">
+  <img src="assets/status.svg" width="100%" alt="Status window: OmniDev, Fullstack Engineer, Bot Summoner, stats, skills and buffs" />
+</p>
 
-<img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph being eaten by a snake" />
+<p align="center">
+  <img src="assets/hero.gif" width="360" alt="anime girl dancing" /><br />
+  <sub><i>current mood: vibing while the build runs (=^･ω･^=)</i></sub>
+</p>
 
-<img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/header-party.svg" width="100%" alt="Party invite" />
+## 🔮 Equipped Skills
 
-<a href="https://omnidevv.biz.id"><img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/link-website.svg" width="49%" alt="Website: omnidevv.biz.id" /></a>
-<a href="https://wa.me/6285869074622"><img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/link-whatsapp.svg" width="49%" alt="WhatsApp" /></a>
-<br />
-<a href="https://t.me/omnidevv"><img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/link-telegram.svg" width="49%" alt="Telegram: @omnidevv" /></a>
-<a href="https://instagram.com/omnidevv"><img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/link-instagram.svg" width="49%" alt="Instagram: @omnidevv" /></a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,tailwind,react,nodejs,php,laravel,mysql,git,github,bash,linux,arch,vscode&perline=8&theme=dark" alt="skills" />
+</p>
 
-<img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/cards/footer.svg" width="100%" alt="System: thanks for visiting, your progress has been saved" />
+## ⚔️ Legendary Items
 
-<img src="assets/bye.gif" width="280" alt="Anime girl waving goodbye" />
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 <a href="https://github.com/OmmniDevv/kana-md">kana-md</a></h3>
+Bot WhatsApp moe serba bisa: downloader, game, RPG, AI, fitur grup lengkap, dashboard web, semua pakai button.
+<br /><br />
+<img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/★_featured-ff6ec7?style=flat-square" alt="featured" />
+</td>
+<td width="50%" valign="top">
+<h3>🌐 <a href="https://github.com/OmmniDevv/kana-web">kana-web</a></h3>
+Dashboard owner &amp; member bot KANA plus katalog plugin yang selalu sinkron dari repo kana-md.
+<br /><br />
+<img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🧹 <a href="https://github.com/OmmniDevv/Elaina-MD">Elaina-MD</a></h3>
+Bot WhatsApp multi device: downloader, game RPG, sticker maker, jadibot. Pensiun dengan hormat, digantikan KANA.
+<br /><br />
+<img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/github/stars/OmmniDevv/Elaina-MD?style=flat-square&color=a855f7" alt="stars" />
+</td>
+<td width="50%" valign="top">
+<h3>🛡️ <a href="https://github.com/OmmniDevv/ReSuSFS">ReSuSFS</a></h3>
+ReSuSFS dengan patch deteksi KMI untuk custom kernel (original by ahmed-alnassif).
+<br /><br />
+<img src="https://img.shields.io/badge/Shell-4eaa25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
+</td>
+</tr>
+</table>
+
+## 📊 Adventure Log
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OmmniDevv&theme=radical" height="170" alt="stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OmmniDevv&theme=radical" height="170" alt="languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=OmmniDevv&theme=radical&hide_border=true&ring=A855F7&fire=FF6EC7&currStreakLabel=22D3EE" alt="streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OmmniDevv&bg_color=141321&color=ff6ec7&line=a855f7&point=22d3ee&area=true&area_color=a855f7&hide_border=true" width="100%" alt="activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/OmmniDevv/OmmniDevv/output/github-contribution-grid-snake-dark.svg" width="100%" alt="contribution snake" />
+</p>
+
+## 💌 Summon Me
+
+<div align="center">
+
+<a href="https://omnidevv.biz.id"><img src="https://img.shields.io/badge/Website-ff6ec7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://wa.me/6285869074622"><img src="https://img.shields.io/badge/WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://t.me/omnidevv"><img src="https://img.shields.io/badge/Telegram-22d3ee?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://instagram.com/omnidevv"><img src="https://img.shields.io/badge/Instagram-a855f7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+<br /><br />
+
+<img src="assets/bye.gif" width="320" alt="anime girl waving goodbye" />
+
+<p><i>"Arigatou for visiting~ jangan lupa kasih ⭐ ya!" (｡•̀ᴗ-)✧</i></p>
+
 
 </div>

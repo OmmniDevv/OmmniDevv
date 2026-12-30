@@ -102,11 +102,8 @@ FONTS = font_css()
 CSS = """
 text{font-family:R,'Segoe UI',Ubuntu,sans-serif;font-weight:600}
 .b{font-weight:700}
-.win{transform-box:fill-box;transform-origin:center;animation:open .7s cubic-bezier(.2,.8,.2,1) both}
-@keyframes open{0%{transform:scaleY(.02);opacity:0}35%{transform:scaleY(.02);opacity:1}100%{transform:scaleY(1);opacity:1}}
-.fade{animation:fade .5s .55s both}@keyframes fade{from{opacity:0}}
-.fill{transform-box:fill-box;transform-origin:left center;animation:fill 1.2s .8s cubic-bezier(.2,.8,.2,1) both}
-@keyframes fill{from{transform:scaleX(0)}}
+.sweep{transform-box:fill-box;opacity:0;animation:sweep 1.3s .2s ease-out}
+@keyframes sweep{0%{opacity:0;transform:translateY(-100%)}15%{opacity:1}100%{opacity:0;transform:translateY(100%)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 """
 
@@ -116,7 +113,9 @@ def svg(w, h, title, body):
             f"<title>{esc(title)}</title>"
             f'<defs><filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>'
             f'<radialGradient id="light" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="{BLUE}" stop-opacity=".22"/>'
-            f'<stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></radialGradient></defs>'
+            f'<stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></radialGradient>'
+            f'<linearGradient id="sweepg" x1="0" y1="0" x2="0" y2="1"><stop offset=".4" stop-color="{BLUE}" stop-opacity="0"/>'
+            f'<stop offset=".5" stop-color="{WHITE}" stop-opacity=".28"/><stop offset=".6" stop-color="{BLUE}" stop-opacity="0"/></linearGradient></defs>'
             f"<style>{FONTS}{CSS}</style>{body}</svg>")
 
 
@@ -144,19 +143,20 @@ def window(x, y, w, h, title, body, tag=None, tag_color=BLUE, glyph=""):
                else f'<circle cx="{x + 30}" cy="{y + 23}" r="4" fill="{ORANGE}"/>'))
     tagsvg = chip(x + w - 16, y + 10, tag, tag_color) if tag else ""
     head = text(x + 52, y + 31, title, 22, INK, "start", True, 'letter-spacing="3"')
-    return (f'<g class="win">'
+    # content never depends on animation: the sweep only adds light, so a frozen frame still shows everything
+    return (f'<g><clipPath id="wclip"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>'
             f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="{BLUE}" stroke-width="6" opacity=".45" filter="url(#glow)"/>'
             f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{NAVY1}" fill-opacity=".94" stroke="{BLUE}" stroke-width="1.5"/>'
             f'<rect x="{x + 1}" y="{y + 1}" width="{w - 2}" height="44" fill="{WHITE}" fill-opacity=".95"/>'
             f"{icon}{head}{tagsvg}"
             f'<g stroke="{c}" stroke-width="3" fill="none">{corners}</g>'
-            f'<g class="fade">{body}</g></g>')
+            f'{body}<g clip-path="url(#wclip)"><rect class="sweep" x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#sweepg)"/></g></g>')
 
 
 def bar(x, y, w, h, ratio, color):
     ratio = max(0.0, min(1.0, ratio))
     return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{WHITE}" fill-opacity=".1"/>'
-            f'<rect class="fill" x="{x}" y="{y}" width="{max(w * ratio, 0.01):.1f}" height="{h}" fill="{color}"/>')
+            f'<rect x="{x}" y="{y}" width="{max(w * ratio, 0.01):.1f}" height="{h}" fill="{color}"/>')
 
 
 def wrap(s, width):
